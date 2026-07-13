@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartRoad</string>
+    <string name="tagline">Crowdsourced Road Hazard Reporting</string>
+
+    <!-- TODO: Replace with your own Google Maps API key (see README) -->
+    <string name="google_maps_key">AIzaSyClmlzz5XCIpGsf6O_DELrTVZA2AN313MY</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_profile">Profile</string>
+</resources>

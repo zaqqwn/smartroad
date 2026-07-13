@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "604823397434",
+    "project_id": "smartroad-b03a7",
+    "storage_bucket": "smartroad-b03a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604823397434:android:f29abd78330d495a468103",
+        "android_client_info": {
+          "package_name": "com.smartroad.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn4Mp1qqzHeGgKEM6P-p2QdR_GuZ2WrmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

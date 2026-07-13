@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/brand_background">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Report a Road Hazard" android:textColor="@color/brand_primary"
+            android:textSize="22sp" android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="Hazard type"
+            android:textColor="@color/text_secondary" />
+
+        <Spinner
+            android:id="@+id/spType"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:background="@color/brand_surface" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="Description"
+            android:textColor="@color/text_secondary" />
+
+        <EditText
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary"
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@color/brand_surface" android:gravity="top"
+            android:hint="Describe the hazard (size, lane, danger level…)"
+            android:inputType="textMultiLine" android:minLines="3" android:padding="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:orientation="horizontal">
+            <Button
+                android:id="@+id/btnCamera"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/brand_primary"
+                android:text="📷 Take Photo" android:textColor="@color/white" />
+            <Button
+                android:id="@+id/btnGallery"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="8dp"
+                android:backgroundTint="@color/brand_primary"
+                android:text="🖼 Gallery" android:textColor="@color/white" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/ivPreview"
+            android:layout_width="match_parent" android:layout_height="200dp"
+            android:layout_marginTop="12dp" android:scaleType="centerCrop"
+            android:visibility="gone" android:contentDescription="Photo preview" />
+
+        <TextView
+            android:id="@+id/tvAutoInfo"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:background="@color/brand_surface"
+            android:padding="12dp" android:text="Auto-attached:\nFetching GPS location…"
+            android:textColor="@color/text_secondary" android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:backgroundTint="@color/brand_accent"
+            android:text="Submit Report" android:textColor="@color/text_primary"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

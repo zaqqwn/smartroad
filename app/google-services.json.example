@@ -1,0 +1,8 @@
+{
+  "_comment": "PLACEHOLDER - download the real google-services.json from Firebase Console (Project settings > Your apps > Android) and save it as android/app/google-services.json",
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "your-project-id"
+  },
+  "client": []
+}

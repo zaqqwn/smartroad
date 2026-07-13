@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SmartRoad custom brand palette -->
+    <color name="brand_primary">#1A3C6E</color>       <!-- deep road-sign blue -->
+    <color name="brand_primary_dark">#122B50</color>
+    <color name="brand_accent">#F5A623</color>        <!-- warning amber -->
+    <color name="brand_background">#F4F6FA</color>
+    <color name="brand_surface">#FFFFFF</color>
+    <color name="text_primary">#1B1F27</color>
+    <color name="text_secondary">#5F6B7A</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Hazard status colors -->
+    <color name="status_new">#D32F2F</color>
+    <color name="status_investigating">#F5A623</color>
+    <color name="status_resolved">#2E7D32</color>
+</resources>

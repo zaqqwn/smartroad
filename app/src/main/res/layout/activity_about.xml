@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/brand_background">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp" android:gravity="center_horizontal">
+
+        <ImageView
+            android:layout_width="96dp" android:layout_height="96dp"
+            android:src="@drawable/ic_launcher_foreground"
+            android:background="@color/brand_primary"
+            android:contentDescription="@string/app_name" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:text="@string/app_name"
+            android:textColor="@color/brand_primary" android:textSize="28sp" android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Version 1.0 • Crowdsourced Road Hazard Reporting"
+            android:textColor="@color/text_secondary" android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:gravity="center"
+            android:text="SmartRoad is a crowdsourced road hazard reporting and monitoring system developed for ICT602 Mobile Technology. Users report potholes, flooding, fallen trees, accidents, damaged signs and broken traffic lights; hazards appear live on a shared map."
+            android:textColor="@color/text_primary" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Development Team"
+            android:textColor="@color/brand_primary" android:textSize="18sp" android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:background="@color/brand_surface"
+            android:padding="16dp" android:lineSpacingExtra="6dp"
+            android:text="AHMAD AIMAN ARIF BIN AHMAD ALIAS\n2025189997 — Mobile App Developer (Lead)\n\nMUHAMMAD NUR IMAN AIMAN BIN MOHD NOH\n2025117223 — Mobile App Developer\n\nMUHAMMAD ZULZARIF BIN ZAHIR\n2025149671 — Web Admin Developer\n\nMUHAMMAD ZAQWAN BIN MOHAMAD HUSSEN\n2025140555 — Presentation, Video &amp; Documentation"
+            android:textColor="@color/text_primary" android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Application Website"
+            android:textColor="@color/brand_primary" android:textSize="18sp" android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvWebsite"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:padding="8dp"
+            android:text="https://github.com/…"
+            android:textColor="#1565C0" android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:gravity="center"
+            android:text="© 2026 SmartRoad Team, Universiti Teknologi MARA.\nAll rights reserved. Developed for ICT602 Mobile Technology."
+            android:textColor="@color/text_secondary" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
